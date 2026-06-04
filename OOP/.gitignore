@@ -1,0 +1,5 @@
+# Ignora cartelle e file generati da Visual Studio, ambienti virtuali e file di cache
+.vs
+.venv
+__pycache__
+*.pyc
